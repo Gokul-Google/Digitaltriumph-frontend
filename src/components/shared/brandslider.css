@@ -1,0 +1,66 @@
+/* Full section background - matches screenshot */
+.section-gradient {
+  background: 
+    radial-gradient(circle at center top, rgba(255,255,255,0.06) 0%, rgba(255,255,255,0.02) 20%, rgba(13,16,26,1) 60%, rgba(8,12,20,1) 100%),
+    linear-gradient(180deg, #0c1422 0%, #0b1320 40%, #09101c 70%, #070d17 100%);
+  background-blend-mode: overlay;
+}
+
+/* Glass style card behind logos */
+.logo-card {
+  /* background: rgba(255,255,255,0.04); */
+  border: 1px solid rgba(255,255,255,0.06);
+
+  padding: 30px 0;
+  backdrop-filter: blur(12px);
+  border-radius: 0px; /* smoother corners */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+}
+
+
+
+
+/* EXTRA: subtle top shadow under the header */
+.header-fall-shadow {
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+/* Infinite slide animation */
+@keyframes slidebrand {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.slidebrand {
+    display: flex;
+    width: max-content;
+  animation: slidebrand 50s linear infinite;
+}
+.object-contain{
+  
+  width: 12vw;
+  max-width: 200px;
+  min-width: 250px;
+  height: 100px;
+ /* background-color: #3a3a3a; /* gray background */
+ background-color: #ffffff; 
+ border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  margin-right:20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.object-contain img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* keeps aspect ratio perfect */
+}
+
+
+

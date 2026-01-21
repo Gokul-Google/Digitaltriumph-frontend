@@ -1,0 +1,5 @@
+@media (min-width:786px){
+    .portfolio-grid > div:nth-child(3n + 2){
+       transform: translateY(100px);
+    }
+}

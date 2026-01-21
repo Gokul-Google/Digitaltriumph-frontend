@@ -1,0 +1,24 @@
+.clip-path-slash {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 30% 100%);
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 10s linear infinite;
+}
+.loaded .animate-spin-slow {
+  animation: none;
+}
+.group:hover .group-hover\:rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.transform-style-preserve-3d {
+  transform-style: preserve-3d;
+}
+.group:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}

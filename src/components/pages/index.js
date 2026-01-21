@@ -1,0 +1,11 @@
+export {default as Home} from './Home.jsx';
+export {default as AboutUs} from './AboutUs.jsx';
+export {default as Portfolio} from './Protfolio.jsx';
+export {default as Careers} from './Careers.jsx';
+export {default as Clients} from './Clients.jsx';
+export {default as Business} from './Business.jsx';
+export {default as Blogs} from './Blogs.jsx';
+export {default as Services} from './Services.jsx';
+export {default as Team} from './Team.jsx';
+export {default as HrSolution} from './HrSolution.jsx'
+export {default as ContactUs} from './ContactUs.jsx';

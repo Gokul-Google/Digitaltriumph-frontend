@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme=dark], [data-theme=dark] *));
+
+/* @theme{
+  --color-bg: #ffffff;
+ --color-bg-dark: #101828;
+} */
+
+body {
+  @apply bg-white text-black/85;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-300;
+}
+html{
+  scroll-behavior: smooth;
+}
+body{
+ width: 100%;
+  overflow-x: hidden;
+  font-optical-sizing: auto;
+ 
+ /* font-family: 'Google Sans Flex', 'Inter', 'Manrope', 'Rubik', sans-serif; */
+ font-family: 'Rubik', 'sans-serif';
+}
+
+/* 
+body {
+  background-color: #101828;
+} */
+.hover-bg-primary:hover { background-color: var(--color-primary)/10; }
+.hover-bg-accent:hover { background-color: var(--color-accent)/10; }
+/* 4️⃣ Animations & utilities */
+@keyframes fadeIn {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+} 
+
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+/* body{ */
+    /* background-color: #101828; */
+    /* background-color: #fff; */
+    
+    /* background-image:url("./src/assets/images/galaxy1.jpg");
+    background-repeat:no-repeat;
+    background-size: cover;
+    opacity: 70%; */
+/* } */
+/* .scrollbar-hide::-webkit-scrollbar {
+  display: none;
+} 
+
+
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+html {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*/
+@keyframes fadeIn{
+  0%{
+    opacity: 0;
+  }
+  100%{
+    opacity: 1;
+  }
+}
+@keyframes slideUp{
+  0%{
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideLeft{
+  0%{
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  100%{
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes zoomIn{
+  0%{
+    opacity: 0;
+    transform: scale(0.9) ;
+  }
+  100%{
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.animate-fadeIn{
+animation: fadeIn 0.8s ease-in-out;  
+}
+.animate-slideUp{
+animation: slideUp 0.8s ease-out forwards;  
+}
+.animate-slideLeft{
+animation: slideLeft 0.8s ease-out forwards;  
+}
+.animate-zoomIn{
+animation: zoomIn 0.6s ease-out forwards;  
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.perspective {
+  perspective: 1200px;
+}
+
+
+.prose a {
+  color: #3b82f6; 
+  text-decoration: underline;
+}
+
+.prose a:hover {
+  color: #60a5fa; 
+  text-decoration: none;
+}
+.prose h1{
+  font-size:1.87rem;
+  font-weight: 500;
+}
+.prose h2{
+  font-size:1.67rem;
+  font-weight: 500;
+}
+.prose h3{
+  font-size:1.47rem;
+  font-weight: 500;
+}
+.prose h4{
+  font-size:1.27rem;
+  font-weight: 500;
+}
+ #software,
+#cloud,
+#managed {
+  scroll-margin-top: 100px;
+} 
+.datamaps-hoverinfo {
+  background: rgba(0, 0, 0, 0.9) !important;
+  color: white !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  font-size: 14px !important;
+  box-shadow: 0 10px 25px rgba(0,0,0,.5);
+} 

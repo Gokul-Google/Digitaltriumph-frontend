@@ -1,0 +1,16 @@
+.rich-text-content h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.rich-text-content p {
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.rich-text-content a {
+  color: #22c55e;
+  font-weight: 600;
+  text-decoration: underline;
+}
